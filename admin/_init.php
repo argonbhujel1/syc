@@ -1,0 +1,1 @@
+<?php require_once dirname(__DIR__).'/includes/functions.php'; require_admin(); csrf_check();
